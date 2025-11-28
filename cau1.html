@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+// Nhập mảng từ người dùng
+let n = parseInt(prompt("Nhập số lượng phần tử (n ≤ 20):"));
+if(n > 20) {
+    alert("Số lượng phần tử không được vượt quá 20!");
+} else {
+    let arr = [];
+    for(let i = 0; i < n; i++) {
+        let value = parseInt(prompt(`Nhập phần tử thứ ${i+1}:`));
+        arr.push(value);
+    }
+
+    // Hiển thị mảng
+    document.write("Mảng vừa nhập: [" + arr.join(", ") + "]<br>");
+
+    // Tính tổng chẵn và tổng lẻ
+    let sumEven = 0;
+    let sumOdd = 0;
+    for(let num of arr) {
+        if(num % 2 === 0) sumEven += num;
+        else sumOdd += num;
+    }
+
+    // Hiển thị hiệu
+    let result = sumEven - sumOdd;
+    document.write(`Tổng số chẵn - Tổng số lẻ = ${result}`);
+}
+</script>
+
+</body>
+</html>

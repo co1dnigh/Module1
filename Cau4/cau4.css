@@ -1,0 +1,141 @@
+:root {
+    --primary: #4F46E5;
+    --primary-hover: #4338ca;
+    --text-main: #1F2937;
+    --text-light: #6B7280;
+    --bg: #F3F4F6;
+    --white: #FFFFFF;
+    --border: #E5E7EB;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text-main);
+    margin: 0;
+    padding: 40px;
+}
+
+.main-layout { max-width: 1200px; margin: 0 auto; }
+
+/* Header */
+.page-header { margin-bottom: 30px; }
+.page-title { font-size: 28px; font-weight: 800; color: #111827; margin: 0; }
+.sub-title { color: var(--text-light); margin-top: 5px; font-size: 14px; }
+
+/* Card Styling */
+.card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border);
+}
+
+.card-header-text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: var(--text-main);
+}
+
+/* Form Styles */
+.input-row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.input-group { flex: 1; min-width: 150px; }
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-light);
+    margin-bottom: 6px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: all 0.2s;
+}
+
+.input-field:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.btn-group { flex: 0 0 auto; }
+
+.btn-primary {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn-primary:hover { background-color: var(--primary-hover); }
+
+/* Table Styles */
+.table-responsive { overflow-x: auto; }
+.modern-table { width: 100%; border-collapse: separate; border-spacing: 0; }
+
+.modern-table th {
+    background-color: #F9FAFB;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-light);
+    padding: 16px 24px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    letter-spacing: 0.05em;
+    vertical-align: middle;
+}
+.modern-table th:first-child { border-top-left-radius: 12px; }
+.modern-table th:last-child { border-top-right-radius: 12px; }
+
+.modern-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle; /* Căn giữa chiều dọc */
+    font-size: 14px;
+    color: var(--text-main);
+}
+.modern-table tr:last-child td { border-bottom: none; }
+.modern-table tr:hover td { background-color: #F9FAFB; }
+
+/* Các class tiện ích căn chỉnh */
+.text-center { text-align: center !important; }
+.text-right { text-align: right !important; }
+
+/* Style riêng cho các cột */
+.code-col { font-family: 'Courier New', monospace; color: var(--text-light); font-weight: 600; }
+.name-col { font-weight: 600; color: #111827; font-size: 15px; }
+.price-col { font-weight: 600; color: var(--text-main); white-space: nowrap; }
+.detail-col { font-size: 12px; color: #9CA3AF; }
+
+/* Badge cho Hãng */
+.brand-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.badge-default { background: #F3F4F6; color: #374151; }
+.badge-apple { background: #EEF2FF; color: #4F46E5; }
+.badge-samsung { background: #ECFDF5; color: #059669; }
+.badge-xiaomi { background: #FFF7ED; color: #EA580C; }

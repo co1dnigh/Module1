@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Test Uppercase Count</title>
+</head>
+<body>
+
+<h2>Kiểm tra số ký tự in hoa</h2>
+
+<input type="text" id="inputStr" placeholder="Nhập chuỗi cần kiểm tra">
+<button onclick="runTest()">Kiểm tra</button>
+
+<p id="result"></p>
+
+<script>
+    function countUpperCase(str) {
+        let count = 0;
+
+        for (let char of str) {
+            if (char >= 'A' && char <= 'Z') {
+                count++;
+            }
+        }
+
+        if (count > 0) {
+            return count;
+        } else {
+            return "The Strings is not contain upper char";
+        }
+    }
+
+    function runTest() {
+        let input = document.getElementById("inputStr").value;
+        let result = countUpperCase(input);
+        document.getElementById("result").innerText = "Kết quả: " + result;
+    }
+</script>
+
+</body>
+</html>

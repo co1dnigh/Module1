@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Điện Thoại UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cau4.css">
+</head>
+<body>
+
+    <div class="main-layout">
+        <header class="page-header">
+            <div>
+                <h1 class="page-title">Quản Lý Điện Thoại</h1>
+                <p class="sub-title">Hệ thống quản lý kho hàng CodeGym</p>
+            </div>
+        </header>
+
+        <div class="card form-card">
+            <h3 class="card-header-text">✨ Thêm sản phẩm mới</h3>
+            <div class="input-row">
+                <div class="input-group">
+                    <label>Mã sản phẩm</label>
+                    <input type="text" id="ma" class="input-field" placeholder="VD: DT01">
+                </div>
+                <div class="input-group" style="flex: 2;">
+                    <label>Tên điện thoại</label>
+                    <input type="text" id="ten" class="input-field" placeholder="VD: iPhone 15 Pro Max">
+                </div>
+                <div class="input-group">
+                    <label>Hãng sản xuất</label>
+                    <select id="hang" class="input-field">
+                        <option value="">Chọn hãng...</option>
+                        <option value="Apple">Apple</option>
+                        <option value="Samsung">Samsung</option>
+                        <option value="Xiaomi">Xiaomi</option>
+                        <option value="Oppo">Oppo</option>
+                        <option value="Sony">Sony</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Giá bán (VNĐ)</label>
+                    <input type="number" id="gia" class="input-field" placeholder="VD: 30000000">
+                </div>
+                <div class="input-group btn-group">
+                    <button onclick="themDienThoai()" class="btn btn-primary">
+                        + Thêm mới
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card table-card">
+            <div class="toolbar">
+                <h3 class="card-header-text">Danh sách sản phẩm</h3>
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm nhanh..." class="input-field search-input">
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="modern-table">
+                    <thead>
+                        <tr>
+                            <th width="10%">Mã ĐT</th>
+                            <th width="25%">Tên Điện Thoại</th>
+                            <th width="15%" class="text-center">Hãng</th> 
+                            <th width="15%" class="text-right">Giá Niêm Yết</th>
+                            <th width="35%">Thông tin chi tiết (System Log)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="thanBang">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="cau4.js"></script>
+</body>
+</html>
